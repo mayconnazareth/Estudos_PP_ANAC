@@ -1,4 +1,4 @@
-Contexto e Objetivos:
+## Contexto e Objetivos:
 
  - O Contexto desse estudos no NotebookLM, e capacitar um aluno que irá fazer a Prova para Piloto Privado da ANAC.
 
@@ -6,9 +6,9 @@ Contexto e Objetivos:
 
  - Formato de Saída: Gerar um cronograma de estudos diários, com os principais temas abordados para o estudo.
 
- Refino: Buscar uma metodologia comprovada, e adaptar o estudo diário com base nela.
+ **Refino**: Buscar uma metodologia comprovada, e adaptar o estudo diário com base nela.
 
- Links Úteis para o estudo:
+ ## Links Úteis para o estudo:
 - Fiz upload de apostilas sobre Meteorologia, Conhecimentos Técnicos, Navegação Área, e Teoria de Voo.
 - Pedi pra ele buscar na internet se as apostilas estavam atualizadas com o contexto atual das provas, e que me trouxesse mais fontes para estudo. E retornou os seguintes links:
  - https://simuladosanac.com/blog/banca-da-anac-2026-piloto-privado/
@@ -20,10 +20,10 @@ Contexto e Objetivos:
  - https://micaelythepilot.com/resumos-piloto-privado
  - https://www.gov.br/anac/pt-br/noticias/2026/provas-teoricas-da-anac-aplicadas-pela-fgv-estao-suspensas-temporariamente.
 
- Pront inicial:
+ **Pront inicial:**
 -  Haja como se fosse o professor e crie um mpa de estudos para uma aluno que precisa abordar todos os temas, e irá fazer a prova daqui a 90 dias. Precisa  de planos de diarios.
 
- Retorno:
+ **Retorno:**
 - Olá, futuro piloto! Como seu professor, organizei um **plano de estudos de 90 dias** focado na sua aprovação de primeira na banca da ANAC para Piloto Privado (PP).
 
 A prova consiste em **100 questões** (20 por matéria), com tempo total de 3 horas e exigência de **70% de acertos** (14 questões) em cada uma das cinco matérias: Meteorologia (MET), Navegação (NAV), Regulamentos (REG), Teoria de Voo (TEV) e Conhecimentos Técnicos (CTE),.
@@ -78,13 +78,13 @@ Prepare-se com antecedência:
 
 Bons estudos! A persistência e a estratégia correta são as chaves para sua CHT,.
 
-Minha Persepção em Relação ao Retorno Inicial:
+**Minha Persepção em Relação ao Retorno Inicial:**
 - Achei interessante, pois ela abordou o meu contexto, e gerou o que eu realmente pedi pra ela fazer, me retornnando o cronograma de estudos diários.
 
-Segunda Pergunta:
+**Segunda Pergunta:**
 - Existe alguma metodologia de estudo que tem base cientifica e poderia me ajudar no aprendisado. Se sim, gere os estudos diarios baseados nessa metodologia.
 
-Retorno:
+**Retorno:**
  - Sim, existem metodologias com base científica que são altamente recomendadas para provas de alto volume de conteúdo como a da ANAC. As mais eficazes citadas nas fontes são a Repetição Espaçada (Spaced Repetition) e o Aprendizado Ativo (Active Learning).
 Abaixo, detalho como aplicar essas metodologias e apresento o cronograma diário estruturado para os seus 90 dias.
 1. As Bases Científicas do seu Estudo
@@ -161,14 +161,14 @@ Foco: Simulados gerais e controle de tempo.
 Dica do Professor:
 Saia do texto e vá para o visual. Para matérias como Regulamentos e Teoria de Voo, desenhar os espaços aéreos ou as forças atuantes na asa ajuda o cérebro a conectar os pontos muito mais rápido do que apenas ler parágrafos. Se você acertar uma questão "chutando" nos simulados, trate-a como um erro e estude o tema novamente
 
-Persepção sobre o Retorno: 
+**Persepção sobre o Retorno:** 
  - Gostei por que ela me trouxe uma nova perspectiva de estudos, abrangendo mais o tema, com sugestões de fazer simulados.
 
 
-Proxima pergunta:
+**Proxima pergunta:**
 - Qual seria o plano de estudos para a segunda-feira. Qual o material que iria usar??? Traga os tópicos para iniciar os estudos
 
-Retorno:
+**Retorno:**
 - Para a sua **segunda-feira**, seguindo a metodologia de matérias rotativas e o plano de 90 dias, o foco total será em **Meteorologia (MET)**. Esta é considerada uma das matérias mais desafiadoras devido ao volume de cálculos e interpretação de mensagens.
 
 Aqui está o seu roteiro detalhado para iniciar os estudos:
@@ -199,9 +199,9 @@ Divida seu tempo de teoria (40-60 min) nestes três pilares fundamentais:
 
 **Dica do Professor:** Meteorologia exige muito visual. Ao estudar as camadas da atmosfera ou os tipos de pressão, tente desenhar os esquemas em seu caderno de resumos para fixar melhor que apenas ler o texto.
 
-Persepção sobre o retorno:
+**Persepção sobre o retorno***:
 - Gostei do que ela retornou. Usou a metodologia de ensino que pedi. 
 
-Conclusão:
+***Conclusão***:
 - Ela foi bem acertiva nas respostas, gostei de como ela gerou os estudos. Acredito que com base no que ela me retornou, é possível estudar e obter sucesso.
 
